@@ -1,8 +1,8 @@
-# CS5396: Speech Processing — IIT Guwahati (IITG)
+# CS5396: Speech Processing — IIT Guwahati
 
-Complete C/C++ assignment submissions and beginner-friendly documentation for the **CS5396 (CS 5396) Speech Processing** course in the M.Tech CSE program at the **Indian Institute of Technology Guwahati (IIT Guwahati / IITG)**, taught by **[Prof. Pradip K. Das (Pradip Kumar Das / P. K. Das)](https://www.iitg.ac.in/pkdas/)**.
+Complete C/C++ assignment submissions and documentation for **CS5396: Speech Processing** in the M.Tech CSE program at the **Indian Institute of Technology Guwahati**, taught by **[Prof. Pradip K. Das](https://www.iitg.ac.in/pkdas/)**.
 
-If you are looking for working C/C++ implementations of classical **speech processing and speech recognition** algorithms—**Yes/No Word Detection (Energy & ZCR)**, **Live Microphone Capture (Win32 `waveIn`)**, **Vowel Recognition (LPC, Levinson-Durbin, Cepstral Coefficients, Hamming Window, Tokhura Distance)**, **Vector Quantization (K-Means & LBG Codebook Generation)**, and **Hidden Markov Models (Forward-Backward, Viterbi, Baum-Welch)**—every assignment folder contains a clean, ready-to-run **Visual Studio (`.sln`) project archive (`.zip`)** alongside a detailed `README.md`.
+Each assignment folder contains a clean, ready-to-run **Visual Studio (`.sln`) project archive (`.zip`)** alongside a beginner-friendly `README.md` covering the problem statement, algorithm, parameters, and step-by-step build/run instructions.
 
 ---
 
@@ -10,9 +10,9 @@ If you are looking for working C/C++ implementations of classical **speech proce
 
 | Field | Details |
 | :--- | :--- |
-| **Course** | CS5396 (CS 5396) — Speech Processing (3-0-0-6) |
-| **Department** | Computer Science and Engineering, IIT Guwahati (IITG) |
-| **Instructor** | [Prof. Pradip K. Das](https://www.iitg.ac.in/pkdas/) (P. K. Das / `pkdas@iitg.ac.in`) |
+| **Course** | CS5396 — Speech Processing (3-0-0-6) |
+| **Department** | Computer Science and Engineering, IIT Guwahati |
+| **Instructor** | [Prof. Pradip K. Das](https://www.iitg.ac.in/pkdas/) (`pkdas@iitg.ac.in`) |
 | **Language / IDE** | C / C++ — Visual Studio 2010 (Win32 Console Application; also builds on newer Visual Studio versions) |
 | **Author** | Aayush Raj — M.Tech CSE, IIT Guwahati (Roll No: `264101001`) |
 
@@ -84,7 +84,7 @@ Audio Capture (CoolEdit / Win32 waveIn)
 
 ## Frequently Asked Questions (FAQ)
 
-### How do I run these IIT Guwahati CS5396 Speech Processing assignments?
+### How do I run these assignments?
 Download the `.zip` archive from the assignment folder, extract it completely, open the `.sln` file in Visual Studio 2010 (or a newer Visual Studio—accept the retargeting prompt if shown), press **`F7`** to build, and **`Ctrl + F5`** to run.
 
 ### Does this repository include solutions for HMM Problem 1, HMM Problem 2, and HMM Problem 3 in C++?
