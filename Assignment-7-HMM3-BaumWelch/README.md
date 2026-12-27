@@ -4,8 +4,6 @@
 - **Instructor:** Prof. Pradip K. Das
 - **Archive:** `264101001_HMM3.zip`
 
-> **Note:** On Microsoft Teams, this task was posted as **CS 5396 Assignment 6 HMM 3**. It is stored here in `Assignment-7-HMM3-BaumWelch` to keep each HMM problem in its own clearly numbered folder.
-
 ---
 
 ## Problem Statement

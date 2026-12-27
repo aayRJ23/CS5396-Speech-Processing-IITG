@@ -37,8 +37,6 @@ I am **Aayush Raj**, an M.Tech student in the Department of Computer Science and
 | 6 | [`Assignment-6-HMM2-Viterbi`](./Assignment-6-HMM2-Viterbi) | HMM Problem 2 — Decoding (Viterbi Algorithm) | `264101001_HMM2.zip` | `P* = 1.8465957236e-131` |
 | 7 | [`Assignment-7-HMM3-BaumWelch`](./Assignment-7-HMM3-BaumWelch) | HMM Problem 3 — Training (Baum-Welch) | `264101001_HMM3.zip` | `P(O \| λ): 1.15e-128 → 6.36e-52` (20 iters) |
 
-> **Note on numbering:** Assignment 7 in this repository corresponds to the course post titled **CS 5396 Assignment 6 HMM 3** (HMM Problem 3). It is placed in its own folder (`Assignment-7-HMM3-BaumWelch`) to keep each HMM problem distinct and easy to browse.
-
 ---
 
 ## Why `.zip` Archives?
