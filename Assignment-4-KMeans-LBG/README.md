@@ -37,3 +37,18 @@ Both programs stop refining when:
 
 - **[`K-Means/README.md`](./K-Means/README.md)** — Problem statement, method, contents, and run steps for K-Means.
 - **[`LBG/README.md`](./LBG/README.md)** — Problem statement, method, contents, and run steps for LBG.
+
+---
+
+## Results Comparison
+
+![Assignment 4: K-Means vs LBG Vector Quantization](../assets/kmeans_vs_lbg_distortion.png)
+
+### Linux / macOS / MinGW (`g++`)
+
+Both implementations are pure standard C++ (no Windows headers). After extracting, run inside the folder containing `main.cpp` and `Universe.csv`:
+
+```bash
+g++ main.cpp -o kmeans && ./kmeans
+g++ main.cpp -o lbg && ./lbg
+```

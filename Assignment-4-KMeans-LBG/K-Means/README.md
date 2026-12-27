@@ -53,3 +53,17 @@ Design a vector quantization codebook of size **`k = 8`** from the given **`Univ
 3. Ensure `Universe.csv` stays inside `K-Means Algorithm/K-Means/` (next to `main.cpp` and `.vcxproj`).
 4. Press **`F7`** to build and **`Ctrl + F5`** to run.
 5. The console prints iteration-wise average distortion, final distortion, cluster counts across all 8 regions, and the final `8 × 12` codebook (also written to `codebook_kmeans.txt`).
+
+### Linux / macOS / MinGW (`g++`)
+
+This code uses pure standard C++ (no Windows headers). Run inside `K-Means Algorithm/K-Means/`:
+
+```bash
+g++ main.cpp -o kmeans
+./kmeans
+```
+
+### Verified Result (`Universe.csv`, `SEED = 1`)
+
+- Converged in **29 iterations** to average Tokhura distortion **`4.335914`**.
+- Region counts: `540, 218, 418, 185, 1012, 2079, 654, 1234`.

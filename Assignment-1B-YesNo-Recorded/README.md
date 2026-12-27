@@ -75,3 +75,11 @@ Near the top of `YesNoDetection.cpp`, change this single line:
 ```
 
 Rebuild (`F7`) and run again (`Ctrl + F5`).
+
+### Sample Output
+
+![Assignment 1B Output](../assets/ass1b_output.png)
+
+### Linux / macOS / MinGW (`g++`) Note
+
+This file uses MSVC-specific `fopen_s` and `fscanf_s` (matching the course `file_handling.cpp` template). To compile with `g++`, replace those calls with standard `fopen` and `fscanf`, then run `g++ YesNoDetection.cpp -o yes_no`.

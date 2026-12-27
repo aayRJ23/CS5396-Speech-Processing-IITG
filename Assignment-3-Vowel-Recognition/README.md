@@ -91,3 +91,14 @@ Build a single Visual Studio C++ program (with an interactive menu selecting **T
 
 - **Validation (`test.txt`):** `Ri`, `Ai`, and `Ci` (without Hamming) match the instructor's values to 6 decimal places; `Ci` (with Hamming) matches to ~4 decimal places (`~1e-4` difference).
 - **Testing (50 unseen utterances `21..30`):** **`50 / 50 = 100.00%` accuracy**. *(Note: `/o/` and `/u/` are acoustically close — e.g., for `264101001_o_28`, distances are `o = 2.90` vs `u = 3.22`.)*
+
+![Assignment 3: Vowel Recognition Results](../assets/vowel_recognition_results.png)
+
+### Linux / macOS / MinGW (`g++`)
+
+This code uses standard C++ with `#ifdef _WIN32` directory handling, so it compiles directly with `g++` (run inside `code_part/assignment3/`):
+
+```bash
+g++ -std=c++11 main.cpp -o vowel_recognition
+./vowel_recognition
+```

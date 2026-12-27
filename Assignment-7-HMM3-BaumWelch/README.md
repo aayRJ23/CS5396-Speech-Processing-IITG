@@ -70,3 +70,14 @@ Write a C++ program to solve **HMM Problem 3** using the **Baum-Welch (EM) Re-es
 - **Final Viterbi state sequence:** State `1` (`t = 1..10`), state `2` (`t = 11..12`), state `3` (`t = 13..17`), state `4` (`t = 18..32`), state `5` (`t = 33..85`).
 
 > **Note:** While Baum-Welch guarantees `P(O | λ)` increases every iteration, `P*` (the single best Viterbi path probability) is not directly maximized and can decrease slightly in later iterations (after iteration 11 here). That behavior is expected.
+
+![Assignment 7: HMM Baum-Welch Training and Decoding](../assets/hmm_baum_welch_convergence.png)
+
+### Linux / macOS / MinGW (`g++`)
+
+Pure standard C++ (no Windows headers). Run inside `264101001_HMM3/HMM3/`:
+
+```bash
+g++ main.cpp -o hmm3
+./hmm3
+```

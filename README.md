@@ -55,6 +55,34 @@ These assignments were built as **Visual Studio 2010 Win32 Console Applications*
 
 > **Tip:** Always run from Visual Studio (or launch the compiled `.exe` from inside the project folder containing `main.cpp`) so relative input paths (`silence.txt`, `recordings/`, `Universe.csv`, `Initial_Model.txt`, etc.) are found automatically.
 
+### Running on Linux / macOS / MinGW (`g++`)
+
+Although these projects include Visual Studio `.sln` files, **Assignments 3–7 compile directly with `g++`** (verified with GCC) — no Visual Studio required:
+
+| Assignment | Direct `g++` Build? | Command (run inside the folder containing `main.cpp`) |
+| :--- | :-: | :--- |
+| **1B — Yes/No (Recorded)** | Needs minor edit | Uses MSVC-specific `fopen_s` / `fscanf_s`; replace with standard `fopen` / `fscanf` to compile with `g++` |
+| **2 — Yes/No (Live Mic)** | Windows only | Uses Win32 `<Windows.h>` and `winmm.lib` (`waveIn` / `waveOut`) |
+| **3 — Vowel Recognition** | Yes | `g++ -std=c++11 main.cpp -o vowel_recognition && ./vowel_recognition` |
+| **4 — K-Means & LBG** | Yes | `g++ main.cpp -o kmeans && ./kmeans` &nbsp;/&nbsp; `g++ main.cpp -o lbg && ./lbg` |
+| **5 — HMM1 (Forward/Backward)** | Yes | `g++ main.cpp -o hmm1 && ./hmm1` |
+| **6 — HMM2 (Viterbi)** | Yes | `g++ main.cpp -o hmm2 && ./hmm2` |
+| **7 — HMM3 (Baum-Welch)** | Yes | `g++ main.cpp -o hmm3 && ./hmm3` |
+
+*(You can also download all archives from the [**`v1.0` Release**](https://github.com/aayRJ23/CS5396-Speech-Processing-IITG/releases/tag/v1.0) page.)*
+
+---
+
+## Results Preview
+
+All charts and terminal outputs below were generated directly by running the compiled C/C++ programs on the included datasets.
+
+![Assignment 3: Vowel Recognition Results](./assets/vowel_recognition_results.png)
+
+![Assignment 4: K-Means vs LBG Vector Quantization](./assets/kmeans_vs_lbg_distortion.png)
+
+![Assignment 7: HMM Baum-Welch Training and Decoding](./assets/hmm_baum_welch_convergence.png)
+
 ---
 
 ## Topics Covered (End-to-End Classical Speech Pipeline)

@@ -53,6 +53,15 @@ Design a vector quantization codebook of size **`k = 8`** from the given **`Univ
 4. Press **`F7`** to build and **`Ctrl + F5`** to run.
 5. The program displays every K-Means iteration at each stage (`1 → 2 → 4 → 8`), region counts, and the final `8 × 12` codebook (also saved to `codebook_lbg.txt`).
 
+### Linux / macOS / MinGW (`g++`)
+
+This code uses pure standard C++ (no Windows headers). Run inside `LBG Algorithm/LBG/`:
+
+```bash
+g++ main.cpp -o lbg
+./lbg
+```
+
 ---
 
 ## Verified Result (`Universe.csv`)

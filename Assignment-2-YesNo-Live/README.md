@@ -49,3 +49,7 @@ Modify the **Assignment 1B Yes/No Detection** program to accept **live audio inp
    - Press **`ENTER`** when prompted and clearly say **"YES"** or **"NO"** within 3 seconds.
    - The program plays back your recording once so you can verify it by ear.
    - It then prints the ambient noise stats, start/end indices, average trailing ZCR, and the detected word (`YES` or `NO`).
+
+### Cross-Platform Note
+
+This assignment is **Windows-only** because it captures and plays back live audio through the Win32 Multimedia API (`<Windows.h>`, `winmm.lib`).

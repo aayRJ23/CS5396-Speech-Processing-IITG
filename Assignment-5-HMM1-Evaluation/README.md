@@ -73,3 +73,14 @@ Forward and backward results MATCH.
 ```
 
 **Sanity Check:** In `Initial_Model.txt`, every emission entry in `B` is `1/32` and every row of `A` sums to `1`, so theoretically `P(O | λ) = (1/32)^85 = 1.1541223272e-128` — an exact match.
+
+![Assignment 5 Output](../assets/hmm1_output.png)
+
+### Linux / macOS / MinGW (`g++`)
+
+Pure standard C++ (no Windows headers). Run inside `264101001_HMM1/HMM1/`:
+
+```bash
+g++ main.cpp -o hmm1
+./hmm1
+```

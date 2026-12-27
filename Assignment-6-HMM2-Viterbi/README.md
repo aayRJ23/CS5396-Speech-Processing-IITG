@@ -70,3 +70,14 @@ State sequence: 1 2 3 4 5 5 5 ... 5   (stays in state 5 from t = 5 to t = 85)
 ```
 
 **Sanity Check:** With uniform emission probabilities `B[j][k] = 1/32` and left-to-right transitions (`0.8` self-loop, `0.2` next state, `a₅₅ = 1.0`), the optimal path transitions `1→2→3→4→5` as early as possible: `0.2⁴ × (1/32)⁸⁵ = 1.8465957236e-131` — an exact match.
+
+![Assignment 6 Output](../assets/hmm2_output.png)
+
+### Linux / macOS / MinGW (`g++`)
+
+Pure standard C++ (no Windows headers). Run inside `264101001_HMM2/HMM2/`:
+
+```bash
+g++ main.cpp -o hmm2
+./hmm2
+```
