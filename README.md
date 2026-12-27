@@ -82,3 +82,7 @@ Audio Capture (CoolEdit / Win32 waveIn)
 ## Academic Notice
 
 This repository is shared for **learning and reference purposes**. If you are currently enrolled in CS5396 or a similar speech processing course, please follow IIT Guwahati's academic integrity guidelines and write your own implementations.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE) — see the file for details.
